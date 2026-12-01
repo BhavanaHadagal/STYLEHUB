@@ -1,0 +1,41 @@
+{
+  "brand": "STYLEHUB",
+  "campaign": "The Biggest Fashion Sale - Promotional EDM",
+  "images": [
+    {
+      "id": "hero-banner",
+      "section": "Hero Section",
+      "url": "https://images.unsplash.com/photo-1549439602-43ebca2327af?auto=format&fit=crop&w=1200&h=720&q=80",
+      "dimensions": "600x360 (2x retina 1200x720)",
+      "alt": "STYLEHUB luxury fashion editorial collection"
+    },
+    {
+      "id": "classic-white-sneakers",
+      "section": "Product Grid - 1",
+      "url": "https://images.unsplash.com/photo-1622760806530-3cb6301c087d?auto=format&fit=crop&w=560&h=560&q=80",
+      "dimensions": "260x260 (2x retina 560x560)",
+      "alt": "Classic White Sneakers"
+    },
+    {
+      "id": "premium-casual-shirt",
+      "section": "Product Grid - 2",
+      "url": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=560&h=560&q=80",
+      "dimensions": "260x260 (2x retina 560x560)",
+      "alt": "Premium Casual Shirt"
+    },
+    {
+      "id": "womens-fashion-handbag",
+      "section": "Product Grid - 3",
+      "url": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=560&h=560&q=80",
+      "dimensions": "260x260 (2x retina 560x560)",
+      "alt": "Women's Fashion Handbag"
+    },
+    {
+      "id": "minimalist-wrist-watch",
+      "section": "Product Grid - 4",
+      "url": "https://images.unsplash.com/photo-1607298786129-cea6ce0d5788?auto=format&fit=crop&w=560&h=560&q=80",
+      "dimensions": "260x260 (2x retina 560x560)",
+      "alt": "Minimalist Wrist Watch"
+    }
+  ]
+}
